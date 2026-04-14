@@ -20,7 +20,7 @@ _message_sent_callback = None
 
 
 def _default_affiliate_url():
-    return "https://zamba.bet/games/spribe/aviator?o=login"
+    return "https://affiliates.topzinho.com/Tracking/click/?affid=2005&campaign=101028&product_id=2&t_type=Register&t_lang=PT"
 
 
 def _resolve_affiliate(is_primary):
